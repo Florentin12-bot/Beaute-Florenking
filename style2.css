@@ -193,6 +193,21 @@ th {
 
 
 
+@media (max-width: 768px) {
+  header, nav, nav ul {
+    position: static !important;
+    height: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 10px;
+  }
+  nav a, nav li, nav button {
+    position: static !important;
+    margin: 0 !important;
+  }
+}
+
 
 
 
