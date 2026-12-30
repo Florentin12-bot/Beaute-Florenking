@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title> 
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+     <header>
+      <a href="index.html" class="logo">
+      <img src="image/logo.jpg"
+           alt="Logo de l'institut de beauté">
+    </a>
+          <div class="rd">
+       <nav class="menu"> 
+      <a href="index.html">Acceuil</a> 
+       <a href="services.html">Nos Services</a> 
+          <a href="rendez-vous.html">Prendre rendez-vous </a> 
+          <a href="liste-rendez-vous.html"> Lstes des rendez-vous</a> 
+            <a href="apropos.html">A Propos</a> 
+             <a href="contact.html">Contact</a>
+             </nav>
+               </div>
+    </header>
+    <main>
+<h1>Contact</h1>
+<form id="formContact">
+  <label>Nom <input type="text" id="nomContact"></label><br>
+ <br> <label>Téléphone <input type="tel" id="telContact"></label><br>
+ <br> <label>Message <textarea id="msgContact"></textarea></label><br>
+ <div class="actions"><button class="BT" type="button" onclick="envoyer('whatsapp')">
+    Envoyer par WhatsApp</button>
+  <button class="BT" type="button" onclick="envoyer('sms')">
+    Envoyer par SMS</button></div>
+</form>
+<script>
+function envoyer(moyen) {
+  const nom = document.getElementById("nomContact").value;
+  const tel = document.getElementById("telContact").value;
+  const msg = document.getElementById("msgContact").value;
+  if (nom === "" || tel === "" || msg === "") {
+    alert("Veuillez remplir tous les champs.");
+    return;
+  }
+  const numero = "2290198689312";
+  const texte = encodeURIComponent(
+    "Nom : " + nom + "\nTéléphone : " + tel + "\nMessage : " + msg
+  );
+  if (moyen === "sms") {
+    window.location.href = "sms:+" + numero + "?body=" + texte;
+  } else {
+    window.location.href = "https://wa.me/" + numero + "?text=" + texte;
+  }
+}
+</script>
+<br>
+<br>
+<br>
+<br><footer>Beauty Studio, 200 rue des Fleurs. Tél. 98 68 93 12</footer><br>
+<script src="script.js"></script>
+</body>
+</html>

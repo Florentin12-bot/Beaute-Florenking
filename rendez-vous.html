@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body id="autre">
+    <header>
+        <a href="index.html" class="logo">
+      <img src="image/logo.jpg"
+           alt="Logo de l'institut de beauté">
+    </a>
+          <div class="rd">
+       <nav class="menu"> 
+      <a href="index.html">Acceuil</a> 
+       <a href="services.html">Nos Services</a> 
+          <a href="rendez-vous.html">Prendre rendez-vous </a> 
+          <a href="liste-rendez-vous.html"> Lstes des rendez-vous</a> 
+            <a href="apropos.html">A Propos</a> 
+             <a href="contact.html">Contact</a>
+             </nav>
+               </div>
+    </header>
+    <main>
+<h1 id="rendez"> Prenez votre rendez vous avec succès à travers ce formulaire</h1>
+<form id="formClient">
+    <br><label for="Nom"> Nom
+        <input type="text" id="Nom"> </label><br>
+   <br> <label for="Prenom"> Prenom<input type="text" id="Prenom"></label><br>
+   <br> <label for="Telephone"> Telephone<input type="tel" name="Numero" id="Numero"></label><br>
+  <br>  <label for="services"> Services (un ou plusieurs) <select id="services"multiple>
+    <option value="Coiffure" data-prix="5000">Coiffure</option>
+    <option value="Manucure"data-prix="5000">Manucure</option>
+    <option value="maquillage"data-prix="7000">maquillage</option>
+    <option value="soins visage"data-prix= "8000">soins de visage</option>
+  </select></label><br>
+   <br> <p>Total extimer: <strong id="Total">0FCFA</strong></p><br>
+  <br>  <label > Date: <input type="date" id="date" ></label><br>
+ <br>   <label> Heure: <input type="time" id="heure" min="00:00"></label><br>
+ <br>   <label> Commentaire (facultatif) <textarea name="texte" ></textarea></label><br>
+  <br>  <button class="actions" id="submit"> Enregistrer le rendez-vous</button><br>
+
+</form>
+
+</main> <br>
+    <footer>Beauty Studio, 200 rue des Fleurs. Tél. 98 68 93 12</footer>
+<script src="script.js"></script>
+</body>
+</html>
