@@ -194,19 +194,42 @@ th {
 
 
 @media (max-width: 768px) {
-  header, nav, nav ul {
+  header, .rd, .menu, .hero, .hero > div, .pages > div,
+  #dis, .services, .services article, .image1 {
     position: static !important;
-    height: auto !important;
     display: flex !important;
     flex-direction: column !important;
     align-items: center !important;
-    gap: 10px;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+    gap: 12px !important;
+    transform: none !important;
   }
-  nav a, nav li, nav button {
+  .menu a, .bouton {
+    position: static !important;
+    display: block !important;
+    width: 90% !important;
+    margin: 0 !important;
+    text-align: center !important;
+    box-sizing: border-box !important;
+  }
+  .image1 img, .services img, .hero img {
+    position: static !important;
+    width: 100% !important;
+    height: auto !important;
+  }
+  .image1 p {
     position: static !important;
     margin: 0 !important;
+    text-align: center !important;
   }
-}
+  .services .image {
+    height: auto !important;
+    font-size: 0 !important; /* cache le texte images/... */
+  }
+  footer { position: static !important; }
 
 
 
